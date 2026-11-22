@@ -1,3 +1,11 @@
+import {
+  Nunito_400Regular,
+  Nunito_400Regular_Italic,
+  Nunito_600SemiBold,
+  Nunito_700Bold,
+  Nunito_800ExtraBold,
+  useFonts,
+} from '@expo-google-fonts/nunito';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -24,7 +32,16 @@ export default function RootLayout() {
 }
 
 function AppShell() {
-  const { ready } = useStore();
+  const { ready: storeReady } = useStore();
+  const [fontsLoaded, fontError] = useFonts({
+    Nunito_400Regular,
+    Nunito_400Regular_Italic,
+    Nunito_600SemiBold,
+    Nunito_700Bold,
+    Nunito_800ExtraBold,
+  });
+  // If fonts fail to load, carry on with the system font rather than hang on the splash screen.
+  const ready = storeReady && (fontsLoaded || !!fontError);
   const th = useTheme();
   const [showSplash, setShowSplash] = useState(true);
   const hideSplash = useCallback(() => setShowSplash(false), []);
@@ -41,6 +58,7 @@ function AppShell() {
       <Stack screenOptions={{ headerShown: false, animation: 'fade', contentStyle: { backgroundColor: th.bg } }}>
         <Stack.Screen name="checkin" options={{ animation: 'fade_from_bottom', gestureEnabled: false }} />
         <Stack.Screen name="entry/[date]" options={{ animation: 'slide_from_right' }} />
+        <Stack.Screen name="breathe" options={{ animation: 'fade_from_bottom' }} />
       </Stack>
       {showSplash && <Splash onDone={hideSplash} />}
     </View>

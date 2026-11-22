@@ -1,8 +1,8 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { Pressable, Text, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
 import { Teddy } from '@/components/Teddy';
-import { Body, Button, Screen, Title } from '@/components/ui';
+import { Body, Button, Screen, T, Title } from '@/components/ui';
 import { fromKey } from '@/lib/dates';
 import { intlLocale, t } from '@/lib/i18n';
 import { questionsFor } from '@/lib/questions';
@@ -31,7 +31,7 @@ export default function EntryView() {
     <Screen>
       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
         <Pressable onPress={() => (router.canGoBack() ? router.back() : router.replace('/calendar'))} accessibilityRole="button" accessibilityLabel={t('common.back')} hitSlop={12}>
-          <Text style={{ fontSize: 30, color: th.accent }}>‹</Text>
+          <T style={{ fontSize: 30, color: th.accent }}>‹</T>
         </Pressable>
         {entry?.rating && <Teddy pose={entry.rating} size={64} idle={false} />}
       </View>
@@ -40,7 +40,7 @@ export default function EntryView() {
       </Title>
       {entry?.rating && (
         <View style={{ alignSelf: 'flex-start', backgroundColor: th[entry.rating], borderRadius: 14, paddingHorizontal: 12, paddingVertical: 4 }}>
-          <Text style={{ color: '#2B2018', fontWeight: '600' }}>{t(`form.${entry.rating}`)}</Text>
+          <T style={{ color: '#2B2018', fontWeight: '600' }}>{t(`form.${entry.rating}`)}</T>
         </View>
       )}
       {answered.length === 0 ? (
@@ -48,7 +48,7 @@ export default function EntryView() {
       ) : (
         answered.map(({ q, text }) => (
           <View key={q.id} style={{ backgroundColor: th.card, borderColor: th.border, borderWidth: 1, borderRadius: 18, padding: 16, gap: 6 }}>
-            <Text style={{ color: th.muted, fontWeight: '600' }}>{t(`q.${q.id}`)}</Text>
+            <T style={{ color: th.muted, fontWeight: '600' }}>{t(`q.${q.id}`)}</T>
             <Body>{text}</Body>
           </View>
         ))

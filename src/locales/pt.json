@@ -1,6 +1,13 @@
 {
   "appName": "Hug Notes",
-  "common": { "next": "Próximo", "back": "Voltar", "skip": "Pular", "close": "Fechar", "cancel": "Cancelar", "delete": "Apagar" },
+  "common": {
+    "next": "Próximo",
+    "back": "Voltar",
+    "skip": "Pular",
+    "close": "Fechar",
+    "cancel": "Cancelar",
+    "delete": "Apagar"
+  },
   "onboarding": {
     "hello": "Oi, eu sou o Teddy!",
     "nameQ": "Como devo te chamar?",
@@ -16,11 +23,25 @@
     "morning": "Bom dia",
     "afternoon": "Boa tarde",
     "evening": "Boa noite",
-    "streak": { "one": "%{count} dia seguido", "other": "%{count} dias seguidos", "zero": "Comece sua sequência hoje" },
+    "streak": {
+      "one": "%{count} dia seguido",
+      "other": "%{count} dias seguidos",
+      "zero": "Comece sua sequência hoje"
+    },
     "tapStart": "Toque para começar o registro de hoje",
     "tapContinue": "Toque para continuar o registro de hoje",
     "seeYou": "Até amanhã",
-    "today": "Hoje"
+    "today": "Hoje",
+    "bubbleStart": "Pronto para guardar o dia? Eu te faço companhia.",
+    "bubbleContinue": "Começamos mais cedo. Vamos terminar juntos.",
+    "bubbleDone": "Você fez seu registro hoje. Tenho orgulho de você!",
+    "affTitle": "Afirmação de hoje",
+    "streakLabel": "dias seguidos",
+    "weekLabel": "Esta semana",
+    "start": "Começar o registro de hoje",
+    "continue": "Continuar registro",
+    "read": "Ler o registro de hoje",
+    "breathe": "Respirar um pouco"
   },
   "form": {
     "answerPh": "Escreva o quanto quiser…",
@@ -46,7 +67,14 @@
     "proud": "Do que você se orgulha hoje?",
     "tomorrow": "No que você quer focar amanhã?"
   },
-  "feelings": { "happy": "Feliz", "calm": "Calmo", "okay": "Ok", "sad": "Triste", "stressed": "Estressado", "tired": "Cansado" },
+  "feelings": {
+    "happy": "Feliz",
+    "calm": "Calmo",
+    "okay": "Ok",
+    "sad": "Triste",
+    "stressed": "Estressado",
+    "tired": "Cansado"
+  },
   "selfcare": {
     "water": "Bebi água",
     "food": "Comi bem",
@@ -56,9 +84,22 @@
     "outside": "Passei tempo ao ar livre",
     "reflect": "Refleti / meditei / rezei"
   },
-  "thanks": { "named": "Obrigado por fazer seu registro hoje, %{name}.", "plain": "Obrigado por fazer seu registro hoje." },
-  "calendar": { "title": "Meus dias", "all": "Todos", "backHome": "Voltar ao início", "empty": "Ainda não há dias aqui" },
-  "entry": { "edit": "Editar", "nothing": "Nada escrito neste dia.", "skipped": "Pulada" },
+  "thanks": {
+    "named": "Obrigado por fazer seu registro hoje, %{name}.",
+    "plain": "Obrigado por fazer seu registro hoje."
+  },
+  "calendar": {
+    "title": "Meus dias",
+    "all": "Todos",
+    "backHome": "Voltar ao início",
+    "empty": "Ainda não há dias aqui",
+    "breatheOffer": "Quer tirar um minuto para respirar?"
+  },
+  "entry": {
+    "edit": "Editar",
+    "nothing": "Nada escrito neste dia.",
+    "skipped": "Pulada"
+  },
   "settings": {
     "title": "Ajustes",
     "name": "Seu nome",
@@ -72,6 +113,34 @@
     "deleteAll": "Apagar todos os dados",
     "deleteConfirm": "Isso remove todos os registros e ajustes deste celular. Não pode ser desfeito."
   },
-  "menu": { "open": "Abrir menu", "home": "Início", "myDays": "Meus dias", "settings": "Ajustes" },
-  "notif": { "title": "O Teddy está aqui 🧸", "body": "Pronto para guardar o dia? Seu registro leva uns cinco minutos." }
+  "menu": {
+    "open": "Abrir menu",
+    "home": "Início",
+    "myDays": "Meus dias",
+    "settings": "Ajustes",
+    "breathing": "Respirar"
+  },
+  "notif": {
+    "title": "O Teddy está aqui 🧸",
+    "body": "Pronto para guardar o dia? Seu registro leva uns cinco minutos."
+  },
+  "breath": {
+    "title": "Respire com o Teddy",
+    "sub": "Inspire 4, segure 2, expire 4.",
+    "in": "Inspire",
+    "hold": "Segure",
+    "out": "Expire",
+    "start": "Começar",
+    "stop": "Parar",
+    "min": "%{count} min",
+    "done": "Muito bem",
+    "doneSub": "Seu corpo agradece. Leve essa calma com você.",
+    "again": "De novo",
+    "home": "Voltar ao início"
+  },
+  "celebrate": {
+    "title": "%{count} dias seguidos!",
+    "sub": "Olha só você cuidando de si.",
+    "tap": "Toque para continuar"
+  }
 }

@@ -1,12 +1,14 @@
 import { getCalendars } from 'expo-localization';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import Animated, { FadeInDown, useAnimatedProps, useSharedValue, withDelay, withTiming, ZoomIn } from 'react-native-reanimated';
 import Svg, { Path } from 'react-native-svg';
 
+import { Celebration } from '@/components/Celebration';
+import { Teddy } from '@/components/Teddy';
 import { TeddyMenu } from '@/components/TeddyMenu';
-import { Button, Chip, Row, Screen, Title } from '@/components/ui';
+import { Button, Card, Chip, Row, Screen, T, Title } from '@/components/ui';
 import { toKey, todayKey } from '@/lib/dates';
 import { intlLocale, t } from '@/lib/i18n';
 import { useStore, type Rating } from '@/lib/store';
@@ -18,7 +20,8 @@ type Filter = 'all' | Rating;
 export default function Calendar() {
   const th = useTheme();
   const { entries } = useStore();
-  const { justDone } = useLocalSearchParams<{ justDone?: string }>();
+  const { justDone, milestone } = useLocalSearchParams<{ justDone?: string; milestone?: string }>();
+  const [celebrate, setCelebrate] = useState(() => Number(milestone ?? 0));
   const now = new Date();
   const [month, setMonth] = useState(() => new Date(now.getFullYear(), now.getMonth(), 1));
   const [filter, setFilter] = useState<Filter>('all');
@@ -52,13 +55,13 @@ export default function Calendar() {
 
         <View style={styles.monthRow}>
           <Pressable onPress={() => shift(-1)} accessibilityRole="button" accessibilityLabel="Previous month" hitSlop={12}>
-            <Text style={[styles.arrow, { color: th.accent }]}>‹</Text>
+            <T style={[styles.arrow, { color: th.accent }]}>‹</T>
           </Pressable>
-          <Text style={{ fontSize: 20, fontWeight: '600', color: th.text, textTransform: 'capitalize' }}>
+          <T style={{ fontSize: 20, fontWeight: '600', color: th.text, textTransform: 'capitalize' }}>
             {month.toLocaleDateString(loc, { month: 'long', year: 'numeric' })}
-          </Text>
+          </T>
           <Pressable onPress={() => shift(1)} disabled={isCurrentMonth} accessibilityRole="button" accessibilityLabel="Next month" hitSlop={12}>
-            <Text style={[styles.arrow, { color: th.accent, opacity: isCurrentMonth ? 0.25 : 1 }]}>›</Text>
+            <T style={[styles.arrow, { color: th.accent, opacity: isCurrentMonth ? 0.25 : 1 }]}>›</T>
           </Pressable>
         </View>
 
@@ -71,7 +74,7 @@ export default function Calendar() {
         <View style={[styles.grid, { backgroundColor: th.card, borderColor: th.border }]}>
           {weekdays.map((w, i) => (
             <View key={`w${i}`} style={styles.cell}>
-              <Text style={{ color: th.muted, fontWeight: '600' }}>{w}</Text>
+              <T style={{ color: th.muted, fontWeight: '600' }}>{w}</T>
             </View>
           ))}
           {cells.map((d, i) => {
@@ -95,7 +98,7 @@ export default function Calendar() {
                   </Animated.View>
                 ) : (
                   <View style={[styles.dayCircle, key === today && { borderWidth: 2, borderColor: th.accent }]}>
-                    <Text style={{ color: future ? th.border : th.text, fontSize: 15 }}>{d.getDate()}</Text>
+                    <T style={{ color: future ? th.border : th.text, fontSize: 15 }}>{d.getDate()}</T>
                   </View>
                 )}
                 <View style={{ height: 8, alignItems: 'center', justifyContent: 'center' }}>
@@ -108,9 +111,21 @@ export default function Calendar() {
           })}
         </View>
 
+        {justDone ? (
+          <Animated.View entering={FadeInDown.delay(700).duration(400)}>
+            <Card tint={th.tint.good} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+              <Teddy pose="heart" size={64} />
+              <View style={{ flex: 1, gap: 10 }}>
+                <T style={{ fontSize: 16, fontWeight: '700' }}>{t('calendar.breatheOffer')}</T>
+                <Button kind="soft" icon="🌬️" label={t('home.breathe')} onPress={() => router.push('/breathe')} />
+              </View>
+            </Card>
+          </Animated.View>
+        ) : null}
         <Button kind="ghost" label={t('calendar.backHome')} onPress={() => router.navigate('/home')} />
       </Screen>
       <TeddyMenu />
+      {celebrate > 0 && <Celebration count={celebrate} onClose={() => setCelebrate(0)} />}
     </View>
   );
 }
@@ -133,7 +148,7 @@ function Tick({ animate }: { animate: boolean }) {
 const styles = StyleSheet.create({
   monthRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   arrow: { fontSize: 34, paddingHorizontal: 12 },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', borderRadius: 24, borderWidth: 1, padding: 8 },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', borderRadius: 26, borderWidth: 0, padding: 10 },
   cell: { width: `${100 / 7}%`, alignItems: 'center', paddingVertical: 5, gap: 3 },
   dayCircle: { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
   dot: { width: 7, height: 7, borderRadius: 4 },

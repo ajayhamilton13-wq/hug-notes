@@ -1,6 +1,6 @@
 import { router, usePathname } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { Modal, Pressable, StyleSheet, Text } from 'react-native';
+import { Modal, Pressable, StyleSheet } from 'react-native';
 import Animated, { FadeIn, FadeInDown, FadeOut, useAnimatedStyle, useSharedValue, withSequence, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -8,12 +8,13 @@ import { t } from '@/lib/i18n';
 import { useTheme } from '@/lib/theme';
 
 import { BASE_POSES, Teddy } from './Teddy';
-import { tapHaptic } from './ui';
+import { T, tapHaptic } from './ui';
 
 const ITEMS = [
-  { key: 'menu.home', href: '/home' },
-  { key: 'menu.myDays', href: '/calendar' },
-  { key: 'menu.settings', href: '/settings' },
+  { key: 'menu.home', href: '/home', icon: '🏡' },
+  { key: 'menu.myDays', href: '/calendar', icon: '📅' },
+  { key: 'menu.breathing', href: '/breathe', icon: '🌬️' },
+  { key: 'menu.settings', href: '/settings', icon: '⚙️' },
 ] as const;
 
 const ROTATE_MS = 3 * 60 * 1000;
@@ -68,7 +69,8 @@ export function TeddyMenu() {
                   onPress={() => go(item.href)}
                   accessibilityRole="menuitem"
                   style={({ pressed }) => [styles.item, { backgroundColor: pressed || path === item.href ? th.accentSoft : 'transparent' }]}>
-                  <Text style={{ color: th.text, fontSize: 17 }}>{t(item.key)}</Text>
+                  <T style={{ fontSize: 20 }}>{item.icon}</T>
+                  <T style={{ fontSize: 17, fontWeight: path === item.href ? '700' : '600' }}>{t(item.key)}</T>
                 </Pressable>
               </Animated.View>
             ))}
@@ -85,9 +87,9 @@ const styles = StyleSheet.create({
   panel: {
     position: 'absolute',
     right: 16,
-    minWidth: 200,
-    borderRadius: 18,
-    borderWidth: 1,
+    minWidth: 220,
+    borderRadius: 24,
+    borderWidth: 0,
     padding: 6,
     shadowColor: '#000',
     shadowOpacity: 0.12,
@@ -95,5 +97,5 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 6 },
     elevation: 6,
   },
-  item: { paddingVertical: 12, paddingHorizontal: 16, borderRadius: 12 },
+  item: { paddingVertical: 12, paddingHorizontal: 14, borderRadius: 14, flexDirection: 'row', alignItems: 'center', gap: 12 },
 });

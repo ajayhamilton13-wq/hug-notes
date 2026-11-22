@@ -1,6 +1,13 @@
 {
   "appName": "Hug Notes",
-  "common": { "next": "Suivant", "back": "Retour", "skip": "Passer", "close": "Fermer", "cancel": "Annuler", "delete": "Supprimer" },
+  "common": {
+    "next": "Suivant",
+    "back": "Retour",
+    "skip": "Passer",
+    "close": "Fermer",
+    "cancel": "Annuler",
+    "delete": "Supprimer"
+  },
   "onboarding": {
     "hello": "Coucou, moi c'est Teddy !",
     "nameQ": "Comment dois-je t'appeler ?",
@@ -16,11 +23,25 @@
     "morning": "Bonjour",
     "afternoon": "Bon après-midi",
     "evening": "Bonsoir",
-    "streak": { "one": "%{count} jour d'affilée", "other": "%{count} jours d'affilée", "zero": "Commence ta série aujourd'hui" },
+    "streak": {
+      "one": "%{count} jour d'affilée",
+      "other": "%{count} jours d'affilée",
+      "zero": "Commence ta série aujourd'hui"
+    },
     "tapStart": "Touche pour commencer le bilan du jour",
     "tapContinue": "Touche pour reprendre le bilan du jour",
     "seeYou": "À demain",
-    "today": "Aujourd'hui"
+    "today": "Aujourd'hui",
+    "bubbleStart": "Prêt·e à poser ta journée ? Je te tiens compagnie.",
+    "bubbleContinue": "On a commencé tout à l'heure. Finissons ensemble.",
+    "bubbleDone": "Tu as fait ton bilan aujourd'hui. Je suis fier de toi !",
+    "affTitle": "Affirmation du jour",
+    "streakLabel": "jours d'affilée",
+    "weekLabel": "Cette semaine",
+    "start": "Commencer le bilan du jour",
+    "continue": "Reprendre le bilan",
+    "read": "Lire l'entrée du jour",
+    "breathe": "Prendre une respiration"
   },
   "form": {
     "answerPh": "Écris autant ou aussi peu que tu veux…",
@@ -46,7 +67,14 @@
     "proud": "De quoi es-tu fier·ère ?",
     "tomorrow": "Sur quoi veux-tu te concentrer demain ?"
   },
-  "feelings": { "happy": "Heureux", "calm": "Calme", "okay": "Correct", "sad": "Triste", "stressed": "Stressé", "tired": "Fatigué" },
+  "feelings": {
+    "happy": "Heureux",
+    "calm": "Calme",
+    "okay": "Correct",
+    "sad": "Triste",
+    "stressed": "Stressé",
+    "tired": "Fatigué"
+  },
   "selfcare": {
     "water": "J'ai bu de l'eau",
     "food": "J'ai bien mangé",
@@ -56,9 +84,22 @@
     "outside": "Je suis sorti·e dehors",
     "reflect": "Réflexion / méditation / prière"
   },
-  "thanks": { "named": "Merci d'avoir fait ton bilan aujourd'hui, %{name}.", "plain": "Merci d'avoir fait ton bilan aujourd'hui." },
-  "calendar": { "title": "Mes jours", "all": "Tous", "backHome": "Retour à l'accueil", "empty": "Aucun jour ici pour l'instant" },
-  "entry": { "edit": "Modifier", "nothing": "Rien d'écrit ce jour-là.", "skipped": "Passée" },
+  "thanks": {
+    "named": "Merci d'avoir fait ton bilan aujourd'hui, %{name}.",
+    "plain": "Merci d'avoir fait ton bilan aujourd'hui."
+  },
+  "calendar": {
+    "title": "Mes jours",
+    "all": "Tous",
+    "backHome": "Retour à l'accueil",
+    "empty": "Aucun jour ici pour l'instant",
+    "breatheOffer": "Envie de prendre une minute pour respirer ?"
+  },
+  "entry": {
+    "edit": "Modifier",
+    "nothing": "Rien d'écrit ce jour-là.",
+    "skipped": "Passée"
+  },
   "settings": {
     "title": "Réglages",
     "name": "Ton prénom",
@@ -72,6 +113,34 @@
     "deleteAll": "Supprimer toutes les données",
     "deleteConfirm": "Cela efface toutes les entrées et réglages de ce téléphone. C'est irréversible."
   },
-  "menu": { "open": "Ouvrir le menu", "home": "Accueil", "myDays": "Mes jours", "settings": "Réglages" },
-  "notif": { "title": "Teddy est là 🧸", "body": "Prêt·e à poser ta journée ? Ton bilan prend environ cinq minutes." }
+  "menu": {
+    "open": "Ouvrir le menu",
+    "home": "Accueil",
+    "myDays": "Mes jours",
+    "settings": "Réglages",
+    "breathing": "Respiration"
+  },
+  "notif": {
+    "title": "Teddy est là 🧸",
+    "body": "Prêt·e à poser ta journée ? Ton bilan prend environ cinq minutes."
+  },
+  "breath": {
+    "title": "Respire avec Teddy",
+    "sub": "Inspire 4, retiens 2, expire 4.",
+    "in": "Inspire",
+    "hold": "Retiens",
+    "out": "Expire",
+    "start": "Commencer",
+    "stop": "Arrêter",
+    "min": "%{count} min",
+    "done": "Bien joué",
+    "doneSub": "Ton corps te remercie. Garde ce calme avec toi.",
+    "again": "Encore",
+    "home": "Retour à l'accueil"
+  },
+  "celebrate": {
+    "title": "%{count} jours d'affilée !",
+    "sub": "Bravo de prendre soin de toi.",
+    "tap": "Touche pour continuer"
+  }
 }

@@ -1,6 +1,13 @@
 {
   "appName": "Hug Notes",
-  "common": { "next": "Next", "back": "Back", "skip": "Skip", "close": "Close", "cancel": "Cancel", "delete": "Delete" },
+  "common": {
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip",
+    "close": "Close",
+    "cancel": "Cancel",
+    "delete": "Delete"
+  },
   "onboarding": {
     "hello": "Hi, I'm Teddy!",
     "nameQ": "What should I call you?",
@@ -16,11 +23,25 @@
     "morning": "Good morning",
     "afternoon": "Good afternoon",
     "evening": "Good evening",
-    "streak": { "one": "%{count} day streak", "other": "%{count} day streak", "zero": "Start your streak today" },
+    "streak": {
+      "one": "%{count} day streak",
+      "other": "%{count} day streak",
+      "zero": "Start your streak today"
+    },
     "tapStart": "Tap to start today's check-in",
     "tapContinue": "Tap to continue today's check-in",
     "seeYou": "See you tomorrow",
-    "today": "Today"
+    "today": "Today",
+    "bubbleStart": "Ready to put the day down? I'll keep you company.",
+    "bubbleContinue": "We started earlier. Let's finish together.",
+    "bubbleDone": "You checked in today. I'm proud of you!",
+    "affTitle": "Today's affirmation",
+    "streakLabel": "day streak",
+    "weekLabel": "This week",
+    "start": "Start today's check-in",
+    "continue": "Continue check-in",
+    "read": "Read today's entry",
+    "breathe": "Take a breath"
   },
   "form": {
     "answerPh": "Write as much or as little as you like…",
@@ -46,7 +67,14 @@
     "proud": "What are you proud of yourself for?",
     "tomorrow": "What would you like to focus on tomorrow?"
   },
-  "feelings": { "happy": "Happy", "calm": "Calm", "okay": "Okay", "sad": "Sad", "stressed": "Stressed", "tired": "Tired" },
+  "feelings": {
+    "happy": "Happy",
+    "calm": "Calm",
+    "okay": "Okay",
+    "sad": "Sad",
+    "stressed": "Stressed",
+    "tired": "Tired"
+  },
   "selfcare": {
     "water": "Drank water",
     "food": "Ate well",
@@ -56,9 +84,22 @@
     "outside": "Spent time outside",
     "reflect": "Reflected / meditated / prayed"
   },
-  "thanks": { "named": "Thank you for checking in today, %{name}.", "plain": "Thank you for checking in today." },
-  "calendar": { "title": "My Days", "all": "All", "backHome": "Back home", "empty": "No days here yet" },
-  "entry": { "edit": "Edit", "nothing": "Nothing written for this day.", "skipped": "Skipped" },
+  "thanks": {
+    "named": "Thank you for checking in today, %{name}.",
+    "plain": "Thank you for checking in today."
+  },
+  "calendar": {
+    "title": "My Days",
+    "all": "All",
+    "backHome": "Back home",
+    "empty": "No days here yet",
+    "breatheOffer": "Want to take a slow minute to breathe?"
+  },
+  "entry": {
+    "edit": "Edit",
+    "nothing": "Nothing written for this day.",
+    "skipped": "Skipped"
+  },
   "settings": {
     "title": "Settings",
     "name": "Your name",
@@ -72,6 +113,34 @@
     "deleteAll": "Delete all data",
     "deleteConfirm": "This removes every entry and setting from this phone. It cannot be undone."
   },
-  "menu": { "open": "Open menu", "home": "Home", "myDays": "My Days", "settings": "Settings" },
-  "notif": { "title": "Teddy is here 🧸", "body": "Ready to put the day down? Your check-in takes about five minutes." }
+  "menu": {
+    "open": "Open menu",
+    "home": "Home",
+    "myDays": "My Days",
+    "settings": "Settings",
+    "breathing": "Breathing"
+  },
+  "notif": {
+    "title": "Teddy is here 🧸",
+    "body": "Ready to put the day down? Your check-in takes about five minutes."
+  },
+  "breath": {
+    "title": "Breathe with Teddy",
+    "sub": "In for 4, hold for 2, out for 4.",
+    "in": "Breathe in",
+    "hold": "Hold",
+    "out": "Breathe out",
+    "start": "Start",
+    "stop": "Stop",
+    "min": "%{count} min",
+    "done": "Nicely done",
+    "doneSub": "Your body thanks you. Carry this calm with you.",
+    "again": "Again",
+    "home": "Back home"
+  },
+  "celebrate": {
+    "title": "%{count}-day streak!",
+    "sub": "Look at you showing up for yourself.",
+    "tap": "Tap anywhere to continue"
+  }
 }

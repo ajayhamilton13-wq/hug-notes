@@ -1,7 +1,7 @@
 import * as Haptics from 'expo-haptics';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { KeyboardAvoidingView, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, Pressable, StyleSheet, TextInput, View } from 'react-native';
 import Animated, {
   FadeIn,
   FadeOut,
@@ -16,9 +16,10 @@ import Animated, {
 } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { MILESTONES } from '@/components/Celebration';
 import { Teddy } from '@/components/Teddy';
-import { Body, Button, Chip, Row, tapHaptic } from '@/components/ui';
-import { todayKey } from '@/lib/dates';
+import { Body, Button, Chip, Row, T, tapHaptic } from '@/components/ui';
+import { computeStreak, todayKey } from '@/lib/dates';
 import { t } from '@/lib/i18n';
 import { FEELINGS, questionsFor, SELFCARE, type Question } from '@/lib/questions';
 import { useStore, type Answer, type Rating } from '@/lib/store';
@@ -59,10 +60,20 @@ export default function CheckIn() {
 
   const finish = () => {
     if (!rating) return;
+    // A streak milestone only counts the first time today's check-in is finished.
+    let milestone = 0;
+    if (date === todayKey() && !entry?.done) {
+      const doneKeys = new Set(Object.values(entries).filter((e) => e.done).map((e) => e.date));
+      doneKeys.add(date);
+      const next = computeStreak(doneKeys);
+      if (MILESTONES.includes(next)) milestone = next;
+    }
     saveEntry(date, { rating, done: true });
     if (Platform.OS !== 'web') Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
     setThanks(true);
-    setTimeout(() => router.replace({ pathname: '/calendar', params: { justDone: date } }), 2500);
+    const params: Record<string, string> = { justDone: date };
+    if (milestone) params.milestone = String(milestone);
+    setTimeout(() => router.replace({ pathname: '/calendar', params }), 2500);
   };
 
   const q = questions[idx];
@@ -72,9 +83,9 @@ export default function CheckIn() {
         <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
           <View style={styles.header}>
             <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel={t('common.close')} hitSlop={12}>
-              <Text style={{ fontSize: 26, color: th.muted }}>×</Text>
+              <T style={{ fontSize: 26, color: th.muted }}>×</T>
             </Pressable>
-            <Text style={{ color: th.muted }}>{t('form.step', { n: idx + 1, total })}</Text>
+            <T style={{ color: th.muted }}>{t('form.step', { n: idx + 1, total })}</T>
             <View style={{ width: 20 }} />
           </View>
           <View style={[styles.track, { backgroundColor: th.border }]}>
@@ -161,9 +172,9 @@ function QuestionCard({ th, q, answer, onSave }: { th: Theme; q: Question; answe
 
   return (
     <View style={{ gap: 18 }}>
-      <Text style={{ fontSize: 26, fontWeight: '700', color: th.text, lineHeight: 33 }} accessibilityRole="header">
+      <T style={{ fontSize: 26, fontWeight: '700', color: th.text, lineHeight: 33 }} accessibilityRole="header">
         {t(`q.${q.id}`)}
-      </Text>
+      </T>
       {q.type === 'text' ? (
         <TextInput
           multiline
@@ -230,9 +241,9 @@ function SavedLabel({ th }: { th: Theme }) {
 function RatingStep({ th, rating, onPick }: { th: Theme; rating?: Rating; onPick: (r: Rating) => void }) {
   return (
     <View style={{ gap: 28 }}>
-      <Text style={{ fontSize: 26, fontWeight: '700', color: th.text }} accessibilityRole="header">
+      <T style={{ fontSize: 26, fontWeight: '700', color: th.text }} accessibilityRole="header">
         {t('form.rateTitle')}
-      </Text>
+      </T>
       <View style={{ flexDirection: 'row', justifyContent: 'space-around' }}>
         {RATINGS.map((r) => (
           <RatingFace key={r.id} th={th} r={r} state={!rating ? 'idle' : rating === r.id ? 'on' : 'off'} onPress={() => onPick(r.id)} />
@@ -259,7 +270,7 @@ function RatingFace({ th, r, state, onPress }: { th: Theme; r: (typeof RATINGS)[
       accessibilityLabel={t(`form.${r.id}`)}>
       <Animated.View style={[{ alignItems: 'center', gap: 8 }, style]}>
         <View style={{ width: 84, height: 84, borderRadius: 42, backgroundColor: th[r.id], alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ fontSize: 46 }}>{r.emoji}</Text>
+          <T style={{ fontSize: 46 }}>{r.emoji}</T>
         </View>
         <Body style={{ fontWeight: '600' }}>{t(`form.${r.id}`)}</Body>
       </Animated.View>

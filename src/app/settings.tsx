@@ -1,9 +1,9 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Alert, Platform, Switch, Text, TextInput, View } from 'react-native';
+import { Alert, Platform, Switch, TextInput, View } from 'react-native';
 
 import { TeddyMenu } from '@/components/TeddyMenu';
-import { Body, Button, Chip, Row, Screen, TimeStepper, Title } from '@/components/ui';
+import { Body, Button, Chip, Row, Screen, T, TimeStepper, Title } from '@/components/ui';
 import { LANGUAGES, t } from '@/lib/i18n';
 import { cancelReminder, scheduleReminder } from '@/lib/reminders';
 import { useStore, type Settings } from '@/lib/store';
@@ -105,7 +105,7 @@ export default function SettingsScreen() {
 function Section({ th, label, children }: { th: Theme; label: string; children: React.ReactNode }) {
   return (
     <View style={{ gap: 10 }}>
-      <Text style={{ color: th.muted, fontWeight: '600', fontSize: 14, textTransform: 'uppercase', letterSpacing: 0.5 }}>{label}</Text>
+      <T style={{ color: th.muted, fontWeight: '600', fontSize: 14, textTransform: 'uppercase', letterSpacing: 0.5 }}>{label}</T>
       {children}
     </View>
   );

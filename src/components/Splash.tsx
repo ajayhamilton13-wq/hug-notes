@@ -1,9 +1,11 @@
 import { useEffect } from 'react';
-import { StyleSheet, Text } from 'react-native';
+import { StyleSheet } from 'react-native';
 import Animated, { FadeIn, FadeOut, ZoomIn } from 'react-native-reanimated';
 
 import { t } from '@/lib/i18n';
 import { useTheme } from '@/lib/theme';
+
+import { T } from './ui';
 
 import { Teddy } from './Teddy';
 
@@ -20,7 +22,7 @@ export function Splash({ onDone }: { onDone: () => void }) {
         <Teddy pose="wave" size={170} waving />
       </Animated.View>
       <Animated.View entering={FadeIn.delay(450).duration(400)}>
-        <Text style={{ fontSize: 30, fontWeight: '700', color: th.text, marginTop: 16 }}>{t('appName')}</Text>
+        <T style={{ fontSize: 30, fontWeight: '700', color: th.text, marginTop: 16 }}>{t('appName')}</T>
       </Animated.View>
     </Animated.View>
   );

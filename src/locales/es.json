@@ -1,6 +1,13 @@
 {
   "appName": "Hug Notes",
-  "common": { "next": "Siguiente", "back": "Atrás", "skip": "Saltar", "close": "Cerrar", "cancel": "Cancelar", "delete": "Borrar" },
+  "common": {
+    "next": "Siguiente",
+    "back": "Atrás",
+    "skip": "Saltar",
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "delete": "Borrar"
+  },
   "onboarding": {
     "hello": "¡Hola, soy Teddy!",
     "nameQ": "¿Cómo te llamo?",
@@ -16,11 +23,25 @@
     "morning": "Buenos días",
     "afternoon": "Buenas tardes",
     "evening": "Buenas noches",
-    "streak": { "one": "Racha de %{count} día", "other": "Racha de %{count} días", "zero": "Empieza tu racha hoy" },
+    "streak": {
+      "one": "Racha de %{count} día",
+      "other": "Racha de %{count} días",
+      "zero": "Empieza tu racha hoy"
+    },
     "tapStart": "Toca para empezar el registro de hoy",
     "tapContinue": "Toca para continuar el registro de hoy",
     "seeYou": "Hasta mañana",
-    "today": "Hoy"
+    "today": "Hoy",
+    "bubbleStart": "¿Listo para cerrar el día? Te acompaño.",
+    "bubbleContinue": "Empezamos antes. Terminemos juntos.",
+    "bubbleDone": "Hoy hiciste tu registro. ¡Estoy orgulloso de ti!",
+    "affTitle": "Afirmación de hoy",
+    "streakLabel": "días seguidos",
+    "weekLabel": "Esta semana",
+    "start": "Empezar el registro de hoy",
+    "continue": "Continuar registro",
+    "read": "Leer la entrada de hoy",
+    "breathe": "Respirar un momento"
   },
   "form": {
     "answerPh": "Escribe tanto o tan poco como quieras…",
@@ -46,7 +67,14 @@
     "proud": "¿De qué te sientes orgulloso u orgullosa?",
     "tomorrow": "¿En qué te gustaría enfocarte mañana?"
   },
-  "feelings": { "happy": "Feliz", "calm": "Tranquilo", "okay": "Normal", "sad": "Triste", "stressed": "Estresado", "tired": "Cansado" },
+  "feelings": {
+    "happy": "Feliz",
+    "calm": "Tranquilo",
+    "okay": "Normal",
+    "sad": "Triste",
+    "stressed": "Estresado",
+    "tired": "Cansado"
+  },
   "selfcare": {
     "water": "Bebí agua",
     "food": "Comí bien",
@@ -56,9 +84,22 @@
     "outside": "Salí al aire libre",
     "reflect": "Reflexioné / medité / recé"
   },
-  "thanks": { "named": "Gracias por tu registro de hoy, %{name}.", "plain": "Gracias por tu registro de hoy." },
-  "calendar": { "title": "Mis días", "all": "Todos", "backHome": "Volver al inicio", "empty": "Aún no hay días aquí" },
-  "entry": { "edit": "Editar", "nothing": "No hay nada escrito este día.", "skipped": "Saltada" },
+  "thanks": {
+    "named": "Gracias por tu registro de hoy, %{name}.",
+    "plain": "Gracias por tu registro de hoy."
+  },
+  "calendar": {
+    "title": "Mis días",
+    "all": "Todos",
+    "backHome": "Volver al inicio",
+    "empty": "Aún no hay días aquí",
+    "breatheOffer": "¿Quieres tomarte un minuto para respirar?"
+  },
+  "entry": {
+    "edit": "Editar",
+    "nothing": "No hay nada escrito este día.",
+    "skipped": "Saltada"
+  },
   "settings": {
     "title": "Ajustes",
     "name": "Tu nombre",
@@ -72,6 +113,34 @@
     "deleteAll": "Borrar todos los datos",
     "deleteConfirm": "Esto elimina todas las entradas y ajustes de este teléfono. No se puede deshacer."
   },
-  "menu": { "open": "Abrir menú", "home": "Inicio", "myDays": "Mis días", "settings": "Ajustes" },
-  "notif": { "title": "Teddy está aquí 🧸", "body": "¿Listo para cerrar el día? Tu registro toma unos cinco minutos." }
+  "menu": {
+    "open": "Abrir menú",
+    "home": "Inicio",
+    "myDays": "Mis días",
+    "settings": "Ajustes",
+    "breathing": "Respirar"
+  },
+  "notif": {
+    "title": "Teddy está aquí 🧸",
+    "body": "¿Listo para cerrar el día? Tu registro toma unos cinco minutos."
+  },
+  "breath": {
+    "title": "Respira con Teddy",
+    "sub": "Inhala 4, sostén 2, exhala 4.",
+    "in": "Inhala",
+    "hold": "Sostén",
+    "out": "Exhala",
+    "start": "Empezar",
+    "stop": "Parar",
+    "min": "%{count} min",
+    "done": "Muy bien",
+    "doneSub": "Tu cuerpo te lo agradece. Lleva esta calma contigo.",
+    "again": "Otra vez",
+    "home": "Volver al inicio"
+  },
+  "celebrate": {
+    "title": "¡Racha de %{count} días!",
+    "sub": "Mira cómo te estás cuidando.",
+    "tap": "Toca para continuar"
+  }
 }
