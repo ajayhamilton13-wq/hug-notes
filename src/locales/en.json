@@ -1,0 +1,77 @@
+{
+  "appName": "Hug Notes",
+  "common": { "next": "Next", "back": "Back", "skip": "Skip", "close": "Close", "cancel": "Cancel", "delete": "Delete" },
+  "onboarding": {
+    "hello": "Hi, I'm Teddy!",
+    "nameQ": "What should I call you?",
+    "namePh": "Your first name",
+    "langQ": "Which language do you prefer?",
+    "reminderQ": "When should I remind you to check in?",
+    "reminderHint": "One gentle reminder a day. You can change it any time.",
+    "noReminder": "No reminder, thanks",
+    "start": "Let's begin",
+    "continue": "Continue"
+  },
+  "home": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening",
+    "streak": { "one": "%{count} day streak", "other": "%{count} day streak", "zero": "Start your streak today" },
+    "tapStart": "Tap to start today's check-in",
+    "tapContinue": "Tap to continue today's check-in",
+    "seeYou": "See you tomorrow",
+    "today": "Today"
+  },
+  "form": {
+    "answerPh": "Write as much or as little as you like…",
+    "other": "Other",
+    "otherPh": "Something else…",
+    "saved": "Saved",
+    "step": "%{n} of %{total}",
+    "rateTitle": "How was your day overall?",
+    "best": "Best day",
+    "good": "Good day",
+    "bad": "Bad day",
+    "done": "Done",
+    "pickRating": "Pick one to finish"
+  },
+  "q": {
+    "happened": "What happened today?",
+    "feeling": "How were you feeling overall?",
+    "did": "What did you do today?",
+    "smile": "What made you smile or feel good?",
+    "better": "What could have made today better?",
+    "wish": "What's one thing you wish you could have said?",
+    "selfcare": "Did you take care of yourself?",
+    "proud": "What are you proud of yourself for?",
+    "tomorrow": "What would you like to focus on tomorrow?"
+  },
+  "feelings": { "happy": "Happy", "calm": "Calm", "okay": "Okay", "sad": "Sad", "stressed": "Stressed", "tired": "Tired" },
+  "selfcare": {
+    "water": "Drank water",
+    "food": "Ate well",
+    "move": "Moved my body",
+    "rest": "Rested",
+    "talk": "Talked to someone",
+    "outside": "Spent time outside",
+    "reflect": "Reflected / meditated / prayed"
+  },
+  "thanks": { "named": "Thank you for checking in today, %{name}.", "plain": "Thank you for checking in today." },
+  "calendar": { "title": "My Days", "all": "All", "backHome": "Back home", "empty": "No days here yet" },
+  "entry": { "edit": "Edit", "nothing": "Nothing written for this day.", "skipped": "Skipped" },
+  "settings": {
+    "title": "Settings",
+    "name": "Your name",
+    "language": "Language",
+    "theme": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark",
+    "reminder": "Daily reminder",
+    "reminderDenied": "Notifications are turned off for Hug Notes in your phone settings.",
+    "deleteAll": "Delete all data",
+    "deleteConfirm": "This removes every entry and setting from this phone. It cannot be undone."
+  },
+  "menu": { "open": "Open menu", "home": "Home", "myDays": "My Days", "settings": "Settings" },
+  "notif": { "title": "Teddy is here 🧸", "body": "Ready to put the day down? Your check-in takes about five minutes." }
+}

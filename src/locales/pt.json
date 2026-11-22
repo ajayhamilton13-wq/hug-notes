@@ -1,0 +1,77 @@
+{
+  "appName": "Hug Notes",
+  "common": { "next": "Próximo", "back": "Voltar", "skip": "Pular", "close": "Fechar", "cancel": "Cancelar", "delete": "Apagar" },
+  "onboarding": {
+    "hello": "Oi, eu sou o Teddy!",
+    "nameQ": "Como devo te chamar?",
+    "namePh": "Seu primeiro nome",
+    "langQ": "Qual idioma você prefere?",
+    "reminderQ": "Quando devo te lembrar do seu registro?",
+    "reminderHint": "Um lembrete gentil por dia. Você pode mudar quando quiser.",
+    "noReminder": "Sem lembrete, obrigado",
+    "start": "Vamos começar",
+    "continue": "Continuar"
+  },
+  "home": {
+    "morning": "Bom dia",
+    "afternoon": "Boa tarde",
+    "evening": "Boa noite",
+    "streak": { "one": "%{count} dia seguido", "other": "%{count} dias seguidos", "zero": "Comece sua sequência hoje" },
+    "tapStart": "Toque para começar o registro de hoje",
+    "tapContinue": "Toque para continuar o registro de hoje",
+    "seeYou": "Até amanhã",
+    "today": "Hoje"
+  },
+  "form": {
+    "answerPh": "Escreva o quanto quiser…",
+    "other": "Outro",
+    "otherPh": "Outra coisa…",
+    "saved": "Salvo",
+    "step": "%{n} de %{total}",
+    "rateTitle": "Como foi o seu dia no geral?",
+    "best": "Dia ótimo",
+    "good": "Dia bom",
+    "bad": "Dia ruim",
+    "done": "Pronto",
+    "pickRating": "Escolha um para terminar"
+  },
+  "q": {
+    "happened": "O que aconteceu hoje?",
+    "feeling": "Como você se sentiu no geral?",
+    "did": "O que você fez hoje?",
+    "smile": "O que te fez sorrir ou se sentir bem?",
+    "better": "O que teria deixado o dia melhor?",
+    "wish": "O que você gostaria de ter dito?",
+    "selfcare": "Você cuidou de si hoje?",
+    "proud": "Do que você se orgulha hoje?",
+    "tomorrow": "No que você quer focar amanhã?"
+  },
+  "feelings": { "happy": "Feliz", "calm": "Calmo", "okay": "Ok", "sad": "Triste", "stressed": "Estressado", "tired": "Cansado" },
+  "selfcare": {
+    "water": "Bebi água",
+    "food": "Comi bem",
+    "move": "Movimentei o corpo",
+    "rest": "Descansei",
+    "talk": "Conversei com alguém",
+    "outside": "Passei tempo ao ar livre",
+    "reflect": "Refleti / meditei / rezei"
+  },
+  "thanks": { "named": "Obrigado por fazer seu registro hoje, %{name}.", "plain": "Obrigado por fazer seu registro hoje." },
+  "calendar": { "title": "Meus dias", "all": "Todos", "backHome": "Voltar ao início", "empty": "Ainda não há dias aqui" },
+  "entry": { "edit": "Editar", "nothing": "Nada escrito neste dia.", "skipped": "Pulada" },
+  "settings": {
+    "title": "Ajustes",
+    "name": "Seu nome",
+    "language": "Idioma",
+    "theme": "Tema",
+    "system": "Sistema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "reminder": "Lembrete diário",
+    "reminderDenied": "As notificações do Hug Notes estão desativadas nos ajustes do celular.",
+    "deleteAll": "Apagar todos os dados",
+    "deleteConfirm": "Isso remove todos os registros e ajustes deste celular. Não pode ser desfeito."
+  },
+  "menu": { "open": "Abrir menu", "home": "Início", "myDays": "Meus dias", "settings": "Ajustes" },
+  "notif": { "title": "O Teddy está aqui 🧸", "body": "Pronto para guardar o dia? Seu registro leva uns cinco minutos." }
+}

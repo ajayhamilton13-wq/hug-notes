@@ -1,0 +1,77 @@
+{
+  "appName": "Hug Notes",
+  "common": { "next": "Suivant", "back": "Retour", "skip": "Passer", "close": "Fermer", "cancel": "Annuler", "delete": "Supprimer" },
+  "onboarding": {
+    "hello": "Coucou, moi c'est Teddy !",
+    "nameQ": "Comment dois-je t'appeler ?",
+    "namePh": "Ton prénom",
+    "langQ": "Quelle langue préfères-tu ?",
+    "reminderQ": "Quand dois-je te rappeler ton bilan ?",
+    "reminderHint": "Un doux rappel par jour. Tu peux le changer à tout moment.",
+    "noReminder": "Pas de rappel, merci",
+    "start": "C'est parti",
+    "continue": "Continuer"
+  },
+  "home": {
+    "morning": "Bonjour",
+    "afternoon": "Bon après-midi",
+    "evening": "Bonsoir",
+    "streak": { "one": "%{count} jour d'affilée", "other": "%{count} jours d'affilée", "zero": "Commence ta série aujourd'hui" },
+    "tapStart": "Touche pour commencer le bilan du jour",
+    "tapContinue": "Touche pour reprendre le bilan du jour",
+    "seeYou": "À demain",
+    "today": "Aujourd'hui"
+  },
+  "form": {
+    "answerPh": "Écris autant ou aussi peu que tu veux…",
+    "other": "Autre",
+    "otherPh": "Autre chose…",
+    "saved": "Enregistré",
+    "step": "%{n} sur %{total}",
+    "rateTitle": "Comment s'est passée ta journée ?",
+    "best": "Super journée",
+    "good": "Bonne journée",
+    "bad": "Mauvaise journée",
+    "done": "Terminé",
+    "pickRating": "Choisis-en un pour terminer"
+  },
+  "q": {
+    "happened": "Que s'est-il passé aujourd'hui ?",
+    "feeling": "Comment t'es-tu senti·e dans l'ensemble ?",
+    "did": "Qu'as-tu fait aujourd'hui ?",
+    "smile": "Qu'est-ce qui t'a fait sourire ou du bien ?",
+    "better": "Qu'est-ce qui aurait rendu la journée meilleure ?",
+    "wish": "Qu'aurais-tu aimé pouvoir dire ?",
+    "selfcare": "As-tu pris soin de toi ?",
+    "proud": "De quoi es-tu fier·ère ?",
+    "tomorrow": "Sur quoi veux-tu te concentrer demain ?"
+  },
+  "feelings": { "happy": "Heureux", "calm": "Calme", "okay": "Correct", "sad": "Triste", "stressed": "Stressé", "tired": "Fatigué" },
+  "selfcare": {
+    "water": "J'ai bu de l'eau",
+    "food": "J'ai bien mangé",
+    "move": "J'ai bougé",
+    "rest": "Je me suis reposé·e",
+    "talk": "J'ai parlé à quelqu'un",
+    "outside": "Je suis sorti·e dehors",
+    "reflect": "Réflexion / méditation / prière"
+  },
+  "thanks": { "named": "Merci d'avoir fait ton bilan aujourd'hui, %{name}.", "plain": "Merci d'avoir fait ton bilan aujourd'hui." },
+  "calendar": { "title": "Mes jours", "all": "Tous", "backHome": "Retour à l'accueil", "empty": "Aucun jour ici pour l'instant" },
+  "entry": { "edit": "Modifier", "nothing": "Rien d'écrit ce jour-là.", "skipped": "Passée" },
+  "settings": {
+    "title": "Réglages",
+    "name": "Ton prénom",
+    "language": "Langue",
+    "theme": "Thème",
+    "system": "Système",
+    "light": "Clair",
+    "dark": "Sombre",
+    "reminder": "Rappel quotidien",
+    "reminderDenied": "Les notifications de Hug Notes sont désactivées dans les réglages du téléphone.",
+    "deleteAll": "Supprimer toutes les données",
+    "deleteConfirm": "Cela efface toutes les entrées et réglages de ce téléphone. C'est irréversible."
+  },
+  "menu": { "open": "Ouvrir le menu", "home": "Accueil", "myDays": "Mes jours", "settings": "Réglages" },
+  "notif": { "title": "Teddy est là 🧸", "body": "Prêt·e à poser ta journée ? Ton bilan prend environ cinq minutes." }
+}
