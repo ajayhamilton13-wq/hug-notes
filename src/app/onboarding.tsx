@@ -32,7 +32,7 @@ export default function Onboarding() {
       <Body muted style={{ textAlign: 'center' }}>
         {t('onboarding.hello')}
       </Body>
-      <Animated.View key={step} entering={FadeInRight.duration(300)} exiting={FadeOutLeft.duration(200)} style={{ gap: 16, flex: 1 }}>
+      <Animated.View key={step} entering={FadeInRight.duration(200)} exiting={FadeOutLeft.duration(200)} style={{ gap: 16, flex: 1 }}>
         {step === 0 && (
           <>
             <Title style={{ textAlign: 'center' }}>{t('onboarding.nameQ')}</Title>

@@ -73,7 +73,7 @@ export default function CheckIn() {
     setThanks(true);
     const params: Record<string, string> = { justDone: date };
     if (milestone) params.milestone = String(milestone);
-    setTimeout(() => router.replace({ pathname: '/calendar', params }), 2500);
+    setTimeout(() => router.replace({ pathname: '/calendar', params }), 1800);
   };
 
   const q = questions[idx];
@@ -93,7 +93,7 @@ export default function CheckIn() {
           </View>
 
           <View style={{ flex: 1, overflow: 'hidden' }}>
-            <Animated.View key={idx} entering={SlideInRight.duration(300)} exiting={SlideOutLeft.duration(300)} style={styles.card}>
+            <Animated.View key={idx} entering={SlideInRight.duration(200)} exiting={SlideOutLeft.duration(200)} style={styles.card}>
               {onRatingStep ? (
                 <RatingStep th={th} rating={rating} onPick={setRating} />
               ) : (
@@ -284,7 +284,7 @@ function ThankYou({ rating, name }: { rating: Rating; name: string }) {
   const pop = useSharedValue(0.4);
   useEffect(() => {
     pop.set(withSpring(1, { damping: 9, stiffness: 140 }));
-    const id = setTimeout(() => setLeaving(true), 2100);
+    const id = setTimeout(() => setLeaving(true), 1450);
     return () => clearTimeout(id);
   }, [pop]);
   const teddyStyle = useAnimatedStyle(() => ({ transform: [{ scale: pop.value }] }));
@@ -295,7 +295,7 @@ function ThankYou({ rating, name }: { rating: Rating; name: string }) {
         <Teddy pose={rating} size={200} />
       </Animated.View>
       <Animated.Text
-        entering={FadeIn.delay(350).duration(400)}
+        entering={FadeIn.delay(200).duration(300)}
         style={{ color: '#fff', fontSize: 22, fontWeight: '600', textAlign: 'center', marginTop: 20 }}
         accessibilityLiveRegion="assertive">
         {name ? t('thanks.named', { name }) : t('thanks.plain')}

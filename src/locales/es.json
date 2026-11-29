@@ -142,5 +142,11 @@
     "title": "¡Racha de %{count} días!",
     "sub": "Mira cómo te estás cuidando.",
     "tap": "Toca para continuar"
+  },
+  "update": {
+    "title": "Actualización disponible",
+    "body": "Hug Notes %{version} está listo. ¿Descargarlo ahora? Tus entradas se quedan en tu teléfono.",
+    "later": "Más tarde",
+    "now": "Actualizar"
   }
 }

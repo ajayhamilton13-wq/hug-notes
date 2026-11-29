@@ -142,5 +142,11 @@
     "title": "%{count}-day streak!",
     "sub": "Look at you showing up for yourself.",
     "tap": "Tap anywhere to continue"
+  },
+  "update": {
+    "title": "Update available",
+    "body": "Hug Notes %{version} is ready. Download it now? Your entries stay on your phone.",
+    "later": "Later",
+    "now": "Update"
   }
 }

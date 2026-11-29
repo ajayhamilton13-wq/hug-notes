@@ -9,19 +9,19 @@ import { T } from './ui';
 
 import { Teddy } from './Teddy';
 
-/** Splash wave: Teddy scales in from 80%, waves twice, app name fades in, then the overlay fades out (~1.8 s). */
+/** Splash wave: Teddy scales in from 80%, waves twice, app name fades in, then the overlay fades out (~0.9 s; kept short so launch feels instant). */
 export function Splash({ onDone }: { onDone: () => void }) {
   const th = useTheme();
   useEffect(() => {
-    const id = setTimeout(onDone, 1800);
+    const id = setTimeout(onDone, 900);
     return () => clearTimeout(id);
   }, [onDone]);
   return (
-    <Animated.View exiting={FadeOut.duration(300)} style={[StyleSheet.absoluteFill, styles.wrap, { backgroundColor: th.bg }]}>
-      <Animated.View entering={ZoomIn.duration(400).withInitialValues({ transform: [{ scale: 0.8 }] })}>
+    <Animated.View exiting={FadeOut.duration(200)} style={[StyleSheet.absoluteFill, styles.wrap, { backgroundColor: th.bg }]}>
+      <Animated.View entering={ZoomIn.duration(250).withInitialValues({ transform: [{ scale: 0.8 }] })}>
         <Teddy pose="wave" size={170} waving />
       </Animated.View>
-      <Animated.View entering={FadeIn.delay(450).duration(400)}>
+      <Animated.View entering={FadeIn.delay(150).duration(250)}>
         <T style={{ fontSize: 30, fontWeight: '700', color: th.text, marginTop: 16 }}>{t('appName')}</T>
       </Animated.View>
     </Animated.View>

@@ -112,7 +112,7 @@ export default function Calendar() {
         </View>
 
         {justDone ? (
-          <Animated.View entering={FadeInDown.delay(700).duration(400)}>
+          <Animated.View entering={FadeInDown.delay(400).duration(300)}>
             <Card tint={th.tint.good} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
               <Teddy pose="heart" size={64} />
               <View style={{ flex: 1, gap: 10 }}>

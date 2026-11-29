@@ -61,7 +61,7 @@ export function Teddy({ pose = 'wave', size = 120, idle = true, waving = false }
   // Wave the arm twice.
   useEffect(() => {
     if (pose !== 'wave' || !waving || reduce) return;
-    const d = { duration: 220, easing: Easing.inOut(Easing.quad) };
+    const d = { duration: 150, easing: Easing.inOut(Easing.quad) };
     wave.set(withSequence(withTiming(1, d), withTiming(-1, d), withTiming(1, d), withTiming(-1, d), withTiming(0, d)));
   }, [pose, waving, reduce, wave]);
 

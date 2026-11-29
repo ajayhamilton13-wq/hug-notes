@@ -142,5 +142,11 @@
     "title": "%{count} dias seguidos!",
     "sub": "Olha só você cuidando de si.",
     "tap": "Toque para continuar"
+  },
+  "update": {
+    "title": "Atualização disponível",
+    "body": "O Hug Notes %{version} está pronto. Baixar agora? Seus registros ficam no seu celular.",
+    "later": "Depois",
+    "now": "Atualizar"
   }
 }

@@ -3,15 +3,20 @@
 A private daily journal where Teddy guides you through a short evening check-in.
 Built with Expo (SDK 58) + Expo Router. Everything is stored on the phone (AsyncStorage); no account, no server.
 
-## Run it
+## Install
+
+Download the latest `.apk` from [Releases](https://github.com/ajayhamilton13-wq/hug-notes/releases/latest) on your Android phone and open it. No Expo Go needed.
+From v1.2.0 on, the app checks this repo's latest release on launch and asks before updating.
+
+## Develop
 
 ```bash
 npm install
-npx expo start          # scan the QR code with Expo Go
-npx expo start --web    # or try it in a browser
+npx expo start --web    # quick look in a browser
 ```
 
-Build an APK: `npx eas-cli@latest build -p android --profile preview` (needs a free Expo account).
+Release APK (on Windows build from a short path such as `C:\Users\you\hnb`, with `cmake.dir` pointing at CMake 3.31+ in `android/local.properties`):
+`npx expo prebuild -p android`, then `cd android && gradlew assembleRelease`. Bump `version` and `android.versionCode` in `app.json` and publish a GitHub release tagged `vX.Y.Z` with the APK attached, so installed apps get the update prompt.
 
 ## What's in it (v1.1)
 
@@ -30,6 +35,7 @@ Build an APK: `npx eas-cli@latest build -p android --profile preview` (needs a f
 | Streak (computed from saved dates) | `src/lib/dates.ts` |
 | 60 affirmations, one per day | `src/lib/affirmations.ts` |
 | Single daily reminder (expo-notifications) | `src/lib/reminders.ts` |
+| Update prompt from GitHub releases | `src/lib/update.ts` |
 | Teddy menu (Home, My Days, Breathing, Settings; pose rotates every 3 min) | `src/components/TeddyMenu.tsx` |
 | Settings: name, language, theme, reminder, delete all | `src/app/settings.tsx` |
 | Languages: en, es, fr, pt — one file each | `src/locales/*.json` |

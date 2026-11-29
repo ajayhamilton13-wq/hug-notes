@@ -13,6 +13,7 @@ import { toKey, todayKey } from '@/lib/dates';
 import { intlLocale, t } from '@/lib/i18n';
 import { useStore } from '@/lib/store';
 import { useTheme, type Theme } from '@/lib/theme';
+import { checkForUpdate } from '@/lib/update';
 
 function useNow() {
   const [now, setNow] = useState(() => new Date());
@@ -23,12 +24,15 @@ function useNow() {
   return now;
 }
 
-const fade = (i: number) => FadeInUp.delay(i * 110).duration(450);
+const fade = (i: number) => FadeInUp.delay(i * 40).duration(250);
 
 export default function Home() {
   const th = useTheme();
   const { settings, entries, streak } = useStore();
   const now = useNow();
+  useEffect(() => {
+    checkForUpdate();
+  }, []);
   const key = todayKey();
   const today = entries[key];
   const done = !!today?.done;
