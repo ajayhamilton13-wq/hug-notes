@@ -59,10 +59,11 @@ export function Screen({ children, scroll = true, style }: { children: ReactNode
 }
 
 export function Title({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
+  const th = useTheme();
   return (
-    <T style={[{ fontSize: 28, fontWeight: '800', lineHeight: 34 }, style]} accessibilityRole="header">
+    <Text style={[{ color: th.text, fontSize: 28, lineHeight: 34 }, style, { fontFamily: FONTS.display, fontWeight: 'normal' }]} accessibilityRole="header">
       {children}
-    </T>
+    </Text>
   );
 }
 

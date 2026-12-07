@@ -18,7 +18,7 @@ import { Teddy } from './Teddy';
 import { T } from './ui';
 
 export const MILESTONES = [3, 7, 14, 30, 100, 365];
-const COLORS = ['#F6C453', '#7ED3B0', '#98B6EC', '#F4A7B9', '#E8875A', '#C9A7F0'];
+const COLORS = ['#F6C453', '#7ED3B0', '#98B6EC', '#F4A7B9', '#7A4A2B', '#F3B54A'];
 
 /** Milestone celebration: soft pastel confetti falls while Teddy holds a banner. Tap anywhere to close. */
 export function Celebration({ count, onClose }: { count: number; onClose: () => void }) {

@@ -147,6 +147,8 @@
     "title": "Update available",
     "body": "Hug Notes %{version} is ready. Download it now? Your entries stay on your phone.",
     "later": "Later",
-    "now": "Update"
+    "now": "Update",
+    "ready": "A fresh version of Hug Notes is ready.",
+    "restart": "Restart"
   }
 }

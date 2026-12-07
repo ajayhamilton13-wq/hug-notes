@@ -147,6 +147,8 @@
     "title": "Actualización disponible",
     "body": "Hug Notes %{version} está listo. ¿Descargarlo ahora? Tus entradas se quedan en tu teléfono.",
     "later": "Más tarde",
-    "now": "Actualizar"
+    "now": "Actualizar",
+    "ready": "Hay una versión nueva de Hug Notes lista.",
+    "restart": "Reiniciar"
   }
 }

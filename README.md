@@ -6,7 +6,16 @@ Built with Expo (SDK 58) + Expo Router. Everything is stored on the phone (Async
 ## Install
 
 Download the latest `.apk` from [Releases](https://github.com/ajayhamilton13-wq/hug-notes/releases/latest) on your Android phone and open it. No Expo Go needed.
-From v1.2.0 on, the app checks this repo's latest release on launch and asks before updating.
+It installs over earlier versions and keeps your entries.
+
+## Updates
+
+- **Small changes (text, screens, colours, fixes): automatic, no download.** From v2.0.0 the app uses EAS Update:
+  it checks Expo on launch, downloads in the background and offers "Restart". Publish with
+  `eas update --channel production --message "What changed"`. Updates only reach builds with the same `version` in `app.json`.
+- **Big changes (new native module, Expo SDK upgrade, new `version`): new APK here.** Bump `version` and
+  `android.versionCode`, build, and publish a GitHub release tagged `vX.Y.Z` with the APK attached;
+  installed apps ask before downloading it (`src/lib/update.ts`).
 
 ## Develop
 
@@ -40,11 +49,11 @@ Release APK (on Windows build from a short path such as `C:\Users\you\hnb`, with
 | Settings: name, language, theme, reminder, delete all | `src/app/settings.tsx` |
 | Languages: en, es, fr, pt — one file each | `src/locales/*.json` |
 
-Design: Nunito font, warm cream/honey palette, light + dark themes. All animations use Reanimated layout animations, which follow the phone's Reduce Motion setting.
+Design (v2): Fredoka headings + Nunito text, cocoa & honey palette from the Figma "v2 · Redesign" page, the illustrated bear (`assets/images/teddy/`), light + dark themes. All animations use Reanimated layout animations, which follow the phone's Reduce Motion setting.
 
 ## Not yet / placeholders
 
-- **Teddy is an SVG drawing**, not the illustrated Lottie file from the spec. `Teddy` takes a `pose` prop, so a Lottie version can replace it without touching screens.
+- **Teddy has one pose.** The licensed bear art is a single standing pose (plus a face crop for small spots), so mood poses look the same. `Teddy` still takes a `pose` prop, so more art or a Lottie version can drop in without touching screens.
 - **No chime** on the thank-you moment yet — needs a bundled sound file + `expo-audio`.
 - Affirmations are English-only for now (other languages fall back to English).
 - Later versions (insights, packs/custom questions, premium, letters, music, memories, backup export) are not started.
